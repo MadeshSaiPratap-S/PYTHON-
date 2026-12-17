@@ -1,0 +1,12 @@
+for i in range(2, 7):
+    if i == 2:
+        print(i, "prime")
+    else:
+        for j in range(2, i//2 + 1):
+            # Check whether i is divisible by any number up to half of i
+            if i % j == 0:
+                print(i, "not prime")
+                break
+        else:
+            # If no divisor is found, the number is prime
+            print(i, "prime")
